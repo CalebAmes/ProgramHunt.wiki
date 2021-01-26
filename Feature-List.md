@@ -2,6 +2,8 @@ Term Key:
 ; aka terminator === like or upvote on program hunt
 version === post
 // === comment
+#'s are used for the technologies you like and for searches
+@'s are used for users and mentions in comments
 
 
 MVP Feature List
