@@ -1,6 +1,6 @@
 ## Site Visitor
 
-### As an unauthorized user…
+### As an unauthorized user...
 
 1. I want to browse the site, so I can enjoy the site content.
 2. I want the registration process to be relatively quick via a simple form, so I can access my account information.
@@ -13,10 +13,14 @@
   - User will be given a message to choose other credentials
 - What happens if the user enters the wrong password confirmation?
   - User will be given a message to reenter the password
+- What routes should we use for create user?
+  - User will login via `/login` route
+- Where should the user be redirected after user account creation?
+  - User will be redirected to `/profile`
 
 ## Registered User
 
-### As a registered user…
+### As a registered user...
 
 1. I want the sign in process to be brief, so I can get logged in quickly.
 2. I want the ability to comment on posts, so I can share my opinion.
@@ -26,9 +30,9 @@
   - User will login via email and password
   - Bonus: Users will have the option to login via username
 - What routes should we use for login?
-  - User will login via /login route
+  - User will login via `/login` route
 - Where should the user be redirected after login?
-  - User will be redirected to the / homepage
+  - User will be redirected to the `/homepage`
 - What happens if the user doesn't exist yet?
   - Display a message informing user
 - What happens if the user enters the wrong password?
@@ -40,8 +44,20 @@
 
 ## Logout
 
-### As a logged in user…
+### As a logged in user...
 
 1. I want to logout via a button, so I can protect my account information.
 
+- Will the user be able to logout quickly?
+  - User can logout via a button
+- Where should the user be redirected after login?
+  - User will be redirected to the `/homepage`
 
+## Demo User
+
+### As a first-time user who just wants to demo Program Hunt...
+
+1. I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Program Hunt without having to go through the trouble of creating a new account.
+
+- Will a demo user have access to the entire site and all features?
+  - Demo will have full access as a logged in registered user
