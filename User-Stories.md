@@ -5,6 +5,13 @@
 1. I want to browse the site, so I can enjoy the site content.
 2. I want the registration process to be relatively quick via a simple form, so I can access my account information.
 
+## Registered User
+
+### As a registered user…
+
+1. I want the sign in process to be brief, so I can get logged in quickly.
+2. I want the ability to comment on posts, so I can share my opinion.
+
 - Will the user enter a username or an email address to login?
   - User will login via email and password
   - Bonus: Users will have the option to login via username
@@ -16,13 +23,6 @@
   - Display a message informing user
 - What happens if the user enters the wrong password?
   - Display a message informing user
-
-## Registered User
-
-### As a registered user…
-
-1. I want the sign in process to be brief, so I can get logged in quickly.
-2. I want the ability to comment on posts, so I can share my opinion.
 
 ## Logout
 
