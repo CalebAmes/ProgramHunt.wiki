@@ -1,6 +1,6 @@
 Schema for PostgresQL using Sequelize ORM
 
-## `Users`
+## `Devs (Users)`
 
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
@@ -13,44 +13,42 @@ Schema for PostgresQL using Sequelize ORM
 
 - unique index on `username`
 - unique index on `email`
-- Sequelize `hasMany` `Chirps` association
+- Sequelize `hasMany` `Programs` association
 - Sequelize `hasMany` `Likes` association
-- Sequelize `belongsToMany` `Chirps` through `Likes` as `LikedChirps` association
   
-## `Chirps`
+## `Program (Products)`
 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
-| `authorId`           | integer   | not null, indexed, foreign key |
+| `description`        | string    | not null                       |
+| `devId`              | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
-- `authorId` references `Users` table
-- index on `authorId`
-- Sequelize `belongsTo` `Users` association
+- `devId` references `Devs` table
+- index on `devId`
+- Sequelize `belongsTo` `Devs` association
 - Sequelize `hasMany` `Likes` association
-- Sequelize `belongsToMany` `Users` through `Likes` as `LikedUsers` association
   
 ## `Likes`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `userId`          | integer   | not null, indexed, foreign key |
-| `chirpId`         | integer   | not null, indexed, foreign key |
+| `devId`          | integer   | not null, indexed, foreign key |
+| `programId`         | integer   | not null, indexed, foreign key |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `userId` references `Users` table
-- `chirpId` references `Chirps` table
-- unique index on `[chirpId, userId]`
-- Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Chirps` association
+- `devId` references `Devs` table
+- `programId` references `Programs` table
+- unique index on `[programId, devId]`
+- Sequelize `belongsTo` `Devs` association
+- Sequelize `belongsTo` `Programs` association
 
-> unique index on `[chirpId, userId]` will only not allow a chirp to be liked by
+> unique index on `[programId, devId]` will only not allow a chirp to be liked by
 the same user more than once.
 
-> We don't need a separate index for `chirpId` or `userId` because the index
-on `[chirpId, userId]` adds it for us.
+> We don't need a separate index for `programId` or `devId` because the index
+on `[programId, devId]` adds it for us.
