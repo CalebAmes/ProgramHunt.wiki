@@ -22,9 +22,9 @@ Users can use a demo login to try the site
 Users can't use certain features without logging in (comments and upvotes)
 
 3. Comments and Versions
-Logged in users can create versions, comments, ';'
-Users can view a list of version on the homepage
-Logged in users can edit version features
+Logged in users can create post, comments, ';'
+Users can view a list of post on the homepage
+Logged in users can edit post features
 
 4. Upvotes
 Logged in users can 'like' features
@@ -34,7 +34,7 @@ The like count is displayed for each ';' --> "terminator"
 Users have a public profile of their own versions
 
 6. Production README
-Brief explanation of what the app is and does
+A brief explanation of what the app is and does
 How to start development environment
 Technologies used
 Link to live site
