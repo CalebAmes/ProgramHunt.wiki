@@ -22,6 +22,7 @@ Schema for PostgresQL using Sequelize ORM
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null                       |
 | `description`        | text      | not null                       |
 | `devId`              | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
