@@ -26,7 +26,8 @@ Schema for PostgresQL using Sequelize ORM
 | `devId`              | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
-| `pictureOrVideo`     | URL       |                           |
+| `video`              | string    |                                |
+| `image`              | string    |                                |
 
 - `devId` references `Devs` table
 - index on `devId`
