@@ -21,19 +21,22 @@ Users can sign up, sign in, log out
 Users can use a demo login to try the site
 Users can't use certain features without logging in (comments and upvotes)
 
-3. Comments and Versions
-Logged in users can create post, comments, ';'
-Users can view a list of post on the homepage
-Logged in users can edit post features
+3. Users can create posts (programs) for the site
+Logged in users can create posts on the site that other users 
+can interact with.
 
-4. Upvotes
+4. Comments
+Logged in users can create comments, ';'
+Users can view a list of post on the homepage
+
+5. Upvotes
 Logged in users can 'like' features
 The like count is displayed for each ';' --> "terminator"
 
-5. Dashboard and Profile
+6. Dashboard and Profile
 Users have a public profile of their own versions
 
-6. Production README
+7. Production README
 A brief explanation of what the app is and does
 How to start development environment
 Technologies used
@@ -43,5 +46,5 @@ Discussion of two features that show off the team's technical abilities
 Discussion of both challenges faced and the way the team solved them
 Code snippets to highlight the best code
 
-7. Bonus - Search Users
+8. Bonus - Search Users
 Users can search for other users through text to see that user's profile
