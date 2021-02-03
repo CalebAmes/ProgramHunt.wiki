@@ -10,6 +10,7 @@ Schema for PostgresQL using Sequelize ORM
 | `hashedPassword`  | string    | not null                  |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
+| `profilePicture`  | URL       |                           |
 
 - unique index on `username`
 - unique index on `email`
@@ -25,6 +26,7 @@ Schema for PostgresQL using Sequelize ORM
 | `devId`              | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
+| `pictureOrVideo`     | URL       |                           |
 
 - `devId` references `Devs` table
 - index on `devId`
@@ -36,8 +38,19 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `devId`          | integer   | not null, indexed, foreign key |
-| `programId`         | integer   | not null, indexed, foreign key |
+| `devId`           | integer   | not null, indexed, foreign key |
+| `programId`       | integer   | not null, indexed, foreign key |
+| `createdAt`       | datetime  | not null                       |
+| `updatedAt`       | datetime  | not null                       |
+
+## `Comments`
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `devId`           | integer   | not null, indexed, foreign key |
+| `comment`         | string    | not null, under 250 chars      |
+| `programId`       | integer   | not null, indexed, foreign key |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
