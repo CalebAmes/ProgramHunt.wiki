@@ -10,7 +10,7 @@ Schema for PostgresQL using Sequelize ORM
 | `hashedPassword`  | string    | not null                  |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
-| `profilePicture`  | URL       |                           |
+| `profilePicture`  | string    |                           |
 
 - unique index on `username`
 - unique index on `email`
